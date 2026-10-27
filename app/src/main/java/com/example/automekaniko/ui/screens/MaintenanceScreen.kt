@@ -83,7 +83,7 @@ fun MaintenanceScreen(
     onStepCheckedChange: (Int, Boolean) -> Unit,
     onNextStepClick: () -> Unit,
     onPrevStepClick: () -> Unit,
-    onStepSelected: (Int) -> Unit = {},
+    onStepSelected: ((Int) -> Unit)? = null,
     onBackClick: () -> Unit,
     onHomeClick: () -> Unit,
     onSettingsClick: () -> Unit,
@@ -101,6 +101,8 @@ fun MaintenanceScreen(
     val guideTitle = selectedMaintenanceGuide?.name ?: "Select Maintenance Guide"
     val currentSlide = selectedMaintenanceGuide?.slides?.getOrNull(currentSlideIndex)
     val totalSlides = selectedMaintenanceGuide?.slides?.size ?: 1
+    val currentSlideSteps = currentSlide?.steps ?: emptyList()
+    val isNextEnabled = currentSlideSteps.isEmpty() || checkedStepIndices.size >= currentSlideSteps.size
 
     AppGlassFrame(modifier = modifier.fillMaxSize()) {
         Scaffold(
@@ -349,7 +351,7 @@ fun MaintenanceScreen(
                                         modifier = Modifier
                                             .align(Alignment.CenterEnd)
                                             .padding(end = 12.dp),
-                                        onStepSelected = onStepSelected
+                                        onStepSelected = null
                                     )
 
                                 }
@@ -488,15 +490,20 @@ fun MaintenanceScreen(
                                                 haptic.performHapticFeedback(HapticFeedbackType.LongPress)
                                                 onNextStepClick()
                                             },
+                                            enabled = isNextEnabled,
                                             modifier = Modifier
                                                 .weight(if (currentSlideIndex > 0) 0.6f else 1f)
                                                 .height(48.dp),
                                             shape = RoundedCornerShape(14.dp),
-                                            colors = ButtonDefaults.buttonColors(containerColor = ThemeRed)
+                                            colors = ButtonDefaults.buttonColors(
+                                                containerColor = ThemeRed,
+                                                disabledContainerColor = ThemeRed.copy(alpha = 0.4f),
+                                                contentColor = Color.White,
+                                                disabledContentColor = Color.White.copy(alpha = 0.6f)
+                                            )
                                         ) {
                                             Text(
                                                 text = if (currentSlideIndex >= totalSlides - 1) "Finish" else "Next Step",
-                                                color = Color.White,
                                                 style = MaterialTheme.typography.labelLarge,
                                                 fontWeight = FontWeight.Bold
                                             )
@@ -627,7 +634,7 @@ fun MaintenanceScreen(
                                         VerticalStepProgressIndicator(
                                             currentStep = currentSlideIndex,
                                             totalSteps = totalSlides,
-                                            onStepSelected = onStepSelected
+                                            onStepSelected = null
                                         )
                                     }
 
@@ -671,15 +678,20 @@ fun MaintenanceScreen(
                                                 haptic.performHapticFeedback(HapticFeedbackType.LongPress)
                                                 onNextStepClick()
                                             },
+                                            enabled = isNextEnabled,
                                             modifier = Modifier
                                                 .weight(if (currentSlideIndex > 0) 0.65f else 1f)
                                                 .height(48.dp),
                                             shape = RoundedCornerShape(14.dp),
-                                            colors = ButtonDefaults.buttonColors(containerColor = ThemeRed)
+                                            colors = ButtonDefaults.buttonColors(
+                                                containerColor = ThemeRed,
+                                                disabledContainerColor = ThemeRed.copy(alpha = 0.4f),
+                                                contentColor = Color.White,
+                                                disabledContentColor = Color.White.copy(alpha = 0.6f)
+                                            )
                                         ) {
                                             Text(
                                                 text = if (currentSlideIndex >= totalSlides - 1) "Finish" else "Next Step",
-                                                color = Color.White,
                                                 style = MaterialTheme.typography.labelLarge,
                                                 fontWeight = FontWeight.Bold
                                             )

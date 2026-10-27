@@ -13,23 +13,28 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
@@ -194,6 +199,17 @@ fun VerticalStepProgressIndicator(
     val iconSize = if (totalSteps > 6) 12.dp else 14.dp
     val verticalPadding = if (totalSteps > 6) 8.dp else 10.dp
 
+    val scrollState = rememberScrollState()
+    val density = LocalDensity.current
+
+    LaunchedEffect(currentStep) {
+        if (totalSteps > 5) {
+            val itemHeightPx = with(density) { (circleSize + lineHeight).toPx() }
+            val targetScroll = ((currentStep - 2).coerceAtLeast(0) * itemHeightPx).toInt()
+            scrollState.animateScrollTo(targetScroll)
+        }
+    }
+
     Surface(
         modifier = modifier,
         shape = RoundedCornerShape(20.dp),
@@ -224,7 +240,14 @@ fun VerticalStepProgressIndicator(
             // Vertical Column of Step Circles with connecting progress lines
             Column(
                 horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.Center
+                verticalArrangement = Arrangement.Top,
+                modifier = if (totalSteps > 5) {
+                    Modifier
+                        .heightIn(max = 210.dp)
+                        .verticalScroll(scrollState)
+                } else {
+                    Modifier
+                }
             ) {
                 for (i in 0 until totalSteps) {
                     val isCompleted = i < currentStep

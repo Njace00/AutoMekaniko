@@ -1,6 +1,7 @@
 package com.example.automekaniko.ui.components
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -35,11 +36,13 @@ import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import com.example.automekaniko.R
+import com.example.automekaniko.ui.theme.AutoMekanikoTheme
 import com.example.automekaniko.ui.theme.ThemeRed
 
 @Composable
@@ -53,6 +56,7 @@ fun ToolsPrepDialog(
     modifier: Modifier = Modifier
 ) {
     val checkedMap = remember { mutableStateMapOf<Int, Boolean>() }
+    val allChecked = safetyChecklist.isEmpty() || safetyChecklist.indices.all { checkedMap[it] == true }
 
     Dialog(
         onDismissRequest = onDismiss,
@@ -190,6 +194,7 @@ fun ToolsPrepDialog(
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
+                            .clickable { checkedMap[index] = !isChecked }
                             .padding(bottom = 8.dp),
                         verticalAlignment = Alignment.Top
                     ) {
@@ -207,7 +212,8 @@ fun ToolsPrepDialog(
                             text = safetyItem,
                             color = MaterialTheme.colorScheme.onSurface,
                             fontSize = 13.5.sp,
-                            lineHeight = 19.sp
+                            lineHeight = 19.sp,
+                            modifier = Modifier.weight(1f)
                         )
                     }
                 }
@@ -220,15 +226,20 @@ fun ToolsPrepDialog(
                         onReadyStart()
                         onDismiss()
                     },
+                    enabled = allChecked,
                     modifier = Modifier
                         .fillMaxWidth()
                         .height(52.dp),
                     shape = RoundedCornerShape(12.dp),
-                    colors = ButtonDefaults.buttonColors(containerColor = ThemeRed)
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = ThemeRed,
+                        disabledContainerColor = ThemeRed.copy(alpha = 0.4f),
+                        contentColor = Color.White,
+                        disabledContentColor = Color.White.copy(alpha = 0.6f)
+                    )
                 ) {
                     Text(
                         text = "I'm Ready — Start Guide",
-                        color = Color.White,
                         fontSize = 15.sp,
                         fontWeight = FontWeight.Bold
                     )
@@ -252,6 +263,31 @@ private fun ToolChip(text: String, modifier: Modifier = Modifier) {
             fontSize = 12.sp,
             fontWeight = FontWeight.Bold,
             modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
+        )
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun ToolsPrepDialogPreview() {
+    AutoMekanikoTheme {
+        ToolsPrepDialog(
+            difficultyText = "Moderate",
+            estTimeText = "30–40 mins",
+            toolsList = listOf(
+                "OBD2 Scanner",
+                "10mm Socket",
+                "5/8 Spark Plug Socket & Extension",
+                "Torque Wrench",
+                "Dielectric Grease"
+            ),
+            safetyChecklist = listOf(
+                "Allow engine to cool down to ambient temperature to prevent thread damage",
+                "Disconnect negative battery cable before touching ignition harness",
+                "Keep area around spark plug wells free of dirt and debris"
+            ),
+            onReadyStart = {},
+            onDismiss = {}
         )
     }
 }

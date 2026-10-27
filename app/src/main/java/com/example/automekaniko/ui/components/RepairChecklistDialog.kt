@@ -1,6 +1,7 @@
 package com.example.automekaniko.ui.components
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -111,6 +112,7 @@ fun RepairChecklistDialog(
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
+                            .clickable { onStepCheckedChange(index, !isChecked) }
                             .padding(bottom = 16.dp),
                         verticalAlignment = Alignment.Top
                     ) {
