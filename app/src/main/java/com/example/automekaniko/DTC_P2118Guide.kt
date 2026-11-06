@@ -36,9 +36,18 @@ val P2118Guide = DtcGuide(
             animationStartTime  = f(0),
             animationTime       = f(0),
             animationDurationMs = 700L,
+            boltSize            = "10mm Clamp & 4× 10mm Throttle Bolts",
             steps               = listOf(
-                ChecklistStep("Inspect engine bay ETCS fuse (10A)", "Locate engine bay fuse box and check 10A ETCS fuse element for blown wire."),
-                ChecklistStep("Check battery voltage (12.4V+ required)", "Low battery voltage can trigger false ETCS motor codes.")
+                ChecklistStep(
+                    label = "Inspect engine bay ETCS fuse (10A)",
+                    info = "Locate engine bay fuse box and check 10A ETCS fuse element for blown wire.",
+                    boltSize = "No bolts (Plastic fuse box side clips)"
+                ),
+                ChecklistStep(
+                    label = "Check battery voltage (12.4V+ required)",
+                    info = "Low battery voltage can trigger false ETCS motor codes. Disconnect negative clamp before teardown.",
+                    boltSize = "10mm Hex Nut (Negative battery clamp)"
+                )
             )
         ),
 
@@ -52,10 +61,23 @@ val P2118Guide = DtcGuide(
             animationDurationMs = 1500L,
             targetPartName      = "Air Intake Hose",
             targetPartLocationNote = "Flexible rubber duct clamped to throttle body",
+            boltSize            = "10mm Hex Hose Clamp Bolts (2×)",
             steps               = listOf(
-                ChecklistStep("Loosen 10mm hose clamp on throttle body inlet", "Unscrew clamp until hose slides off smoothly."),
-                ChecklistStep("Disconnect vacuum hoses attached to intake duct", "Mark hose locations if necessary."),
-                ChecklistStep("Pull intake hose off throttle body spout", "Inspect interior hose walls for oil contamination or tears.")
+                ChecklistStep(
+                    label = "Loosen 10mm hose clamp on throttle body inlet",
+                    info = "Unscrew clamp until hose slides off smoothly.",
+                    boltSize = "10mm Hex Screw Clamp (M6 worm/band clamp)"
+                ),
+                ChecklistStep(
+                    label = "Disconnect vacuum hoses attached to intake duct",
+                    info = "Mark hose locations if necessary.",
+                    boltSize = "No bolts (Pinch-style spring hose clips)"
+                ),
+                ChecklistStep(
+                    label = "Pull intake hose off throttle body spout",
+                    info = "Inspect interior hose walls for oil contamination or tears.",
+                    boltSize = "10mm Hex Clamp (Airbox side, if removing full duct)"
+                )
             )
         ),
 
@@ -69,10 +91,23 @@ val P2118Guide = DtcGuide(
             animationDurationMs = 1500L,
             targetPartName      = "Throttle Body Assembly",
             targetPartLocationNote = "Secured with four 10mm bolts to intake manifold",
+            boltSize            = "10mm Hex Flange Bolts (4× M6 × 1.0)",
             steps               = listOf(
-                ChecklistStep("Press release tab on 6-pin ETCS connector and disconnect", "Inspect pins for green corrosion or bent terminals."),
-                ChecklistStep("Remove 4 mounting bolts (10mm) in cross-pattern", "Keep bolts organized."),
-                ChecklistStep("Carefully detach throttle body from intake manifold", "Discard old paper/rubber gasket.")
+                ChecklistStep(
+                    label = "Press release tab on 6-pin ETCS connector and disconnect",
+                    info = "Inspect pins for green corrosion or bent terminals.",
+                    boltSize = "No bolts (Push-tab electrical connector)"
+                ),
+                ChecklistStep(
+                    label = "Remove 4 mounting bolts (10mm) in cross-pattern",
+                    info = "Keep bolts organized.",
+                    boltSize = "10mm Hex Flange Bolts (4× M6 × 1.0)"
+                ),
+                ChecklistStep(
+                    label = "Carefully detach throttle body from intake manifold",
+                    info = "Discard old paper/rubber gasket.",
+                    boltSize = "No bolts (Lift assembly clear of manifold)"
+                )
             )
         ),
 
@@ -86,10 +121,23 @@ val P2118Guide = DtcGuide(
             animationDurationMs = 1500L,
             targetPartName      = "Throttle Valve Plate",
             targetPartLocationNote = "Clean carbon buildup around valve perimeter",
+            boltSize            = "No bolts (Do NOT unbolt motor cover)",
             steps               = listOf(
-                ChecklistStep("Spray aerosol cleaner on microfiber rag", "Do NOT spray directly onto electronic motor housing!"),
-                ChecklistStep("Wipe dark carbon ridge around valve perimeter", "Ensure plate moves smoothly when gently pushed."),
-                ChecklistStep("Measure motor coil resistance with multimeter (0.3–10 Ω)", "If resistance is infinite or zero, replace throttle assembly.")
+                ChecklistStep(
+                    label = "Spray aerosol cleaner on microfiber rag",
+                    info = "Do NOT spray directly onto electronic motor housing!",
+                    boltSize = "No bolts (Keep sealed Torx motor screws intact)"
+                ),
+                ChecklistStep(
+                    label = "Wipe dark carbon ridge around valve perimeter",
+                    info = "Ensure plate moves smoothly when gently pushed.",
+                    boltSize = "No bolts (Manual cleaning)"
+                ),
+                ChecklistStep(
+                    label = "Measure motor coil resistance with multimeter (0.3–10 Ω)",
+                    info = "If resistance is infinite or zero, replace throttle assembly.",
+                    boltSize = "No bolts (Probe 6-pin terminal pins)"
+                )
             )
         ),
 
@@ -103,10 +151,23 @@ val P2118Guide = DtcGuide(
             animationDurationMs = 1500L,
             targetPartName      = "New Throttle Gasket",
             targetPartLocationNote = "Torqued to 10 Nm (7 ft-lb)",
+            boltSize            = "10mm Bolts (4× · 10 Nm) + 10mm Clamp",
             steps               = listOf(
-                ChecklistStep("Place new gasket on intake manifold mating surface", "Ensure proper orientation."),
-                ChecklistStep("Torque 4 mounting bolts in cross-pattern to 10 Nm (7 ft-lb)", "Avoid overtightening into plastic intake manifold."),
-                ChecklistStep("Reconnect battery, turn ignition ON for 10s without starting", "Allows ECM to perform initial throttle zero-position calibration.")
+                ChecklistStep(
+                    label = "Place new gasket on intake manifold mating surface",
+                    info = "Ensure proper orientation.",
+                    boltSize = "No bolts (Align 4 bolt holes on manifold)"
+                ),
+                ChecklistStep(
+                    label = "Torque 4 mounting bolts in cross-pattern to 10 Nm (7 ft-lb)",
+                    info = "Avoid overtightening into plastic intake manifold.",
+                    boltSize = "10mm Hex Flange Bolts (4×) · Torque: 10 Nm"
+                ),
+                ChecklistStep(
+                    label = "Reconnect battery, turn ignition ON for 10s without starting",
+                    info = "Re-tighten intake clamp and negative battery terminal, then allow ECM throttle calibration.",
+                    boltSize = "10mm Hose Clamp Screw + 10mm Battery Nut (5–7 Nm)"
+                )
             )
         )
     )

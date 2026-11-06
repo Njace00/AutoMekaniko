@@ -49,6 +49,7 @@ import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import com.example.automekaniko.ChecklistStep
@@ -63,6 +64,7 @@ import com.example.automekaniko.ui.components.GlassCard
 import com.example.automekaniko.ui.components.InfoSection
 import com.example.automekaniko.ui.components.NavTab
 import com.example.automekaniko.ui.components.RepairChecklistDialog
+import com.example.automekaniko.ui.components.StepBoltSpec
 import com.example.automekaniko.ui.components.VerticalStepProgressIndicator
 import com.example.automekaniko.ui.components.TechnicalInfoDialog
 import com.example.automekaniko.ui.components.ToolsPrepDialog
@@ -458,6 +460,15 @@ fun MaintenanceScreen(
                                                         style = MaterialTheme.typography.bodyMedium,
                                                         color = MaterialTheme.colorScheme.onSurfaceVariant
                                                     )
+                                                    if (!slide.boltSize.isNullOrBlank()) {
+                                                        Spacer(modifier = Modifier.height(6.dp))
+                                                        Text(
+                                                            text = "Bolt size: ${slide.boltSize}",
+                                                            style = MaterialTheme.typography.bodySmall,
+                                                            fontWeight = FontWeight.Medium,
+                                                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                                                        )
+                                                    }
                                                 }
                                             }
                                         }
@@ -567,8 +578,19 @@ fun MaintenanceScreen(
                                                         style = MaterialTheme.typography.bodySmall,
                                                         color = Color.White.copy(alpha = 0.88f),
                                                         maxLines = 2,
+                                                        overflow = TextOverflow.Ellipsis,
                                                         modifier = Modifier.padding(top = 2.dp)
                                                     )
+                                                    if (!slide.boltSize.isNullOrBlank()) {
+                                                        Text(
+                                                            text = "Bolt size: ${slide.boltSize}",
+                                                            style = MaterialTheme.typography.bodySmall,
+                                                            color = Color.White.copy(alpha = 0.78f),
+                                                            maxLines = 1,
+                                                            overflow = TextOverflow.Ellipsis,
+                                                            modifier = Modifier.padding(top = 4.dp)
+                                                        )
+                                                    }
                                                 }
                                             }
                                         }
@@ -764,17 +786,48 @@ fun MaintenanceScreen(
         // Repair Checklist Dialog
         if (showChecklistDialog && selectedMaintenanceGuide != null) {
             val sampleChecklist = currentSlide?.steps?.ifEmpty { null } ?: listOf(
-                ChecklistStep("Ensure the engine is cool and the ignition is off", "Working on a hot engine can cause severe burns. Wait at least 30 minutes."),
-                ChecklistStep("Open the hood and visually inspect the engine bay", "Look for loose wires, signs of rodents, or obvious fluid leaks."),
-                ChecklistStep("Inspect fluids and components", "Check oil dipstick, air filter, or battery terminals.")
+                ChecklistStep(
+                    label = "Ensure the engine is cool and the ignition is off",
+                    info = "Working on a hot engine can cause severe burns. Wait at least 30 minutes.",
+                    boltSize = "No bolts (Cool-down safety check)"
+                ),
+                ChecklistStep(
+                    label = "Open the hood and visually inspect the engine bay",
+                    info = "Look for loose wires, signs of rodents, or obvious fluid leaks.",
+                    boltSize = "No bolts (Manual hood latch & prop rod)"
+                ),
+                ChecklistStep(
+                    label = "Inspect fluids and components",
+                    info = "Check oil dipstick, air filter, or battery terminals.",
+                    boltSize = "Ref: 10mm Battery/Airbox · 14mm Oil Drain"
+                )
             )
+
+            val overviewStepBolts = if (currentSlideIndex == 0) {
+                val slidesForOverview = if (selectedMaintenanceGuide.slides.size > 1) {
+                    selectedMaintenanceGuide.slides.mapIndexedNotNull { idx, slide ->
+                        if (idx == 0) null
+                        else slide.boltSize?.let { StepBoltSpec(stepNumber = idx + 1, stepTitle = slide.title, boltSize = it) }
+                    }
+                } else {
+                    selectedMaintenanceGuide.slides.mapIndexedNotNull { idx, slide ->
+                        slide.boltSize?.let { StepBoltSpec(stepNumber = idx + 1, stepTitle = slide.title, boltSize = it) }
+                    }
+                }
+                slidesForOverview
+            } else {
+                emptyList()
+            }
 
             RepairChecklistDialog(
                 slideTitle = currentSlide?.title ?: "Overview",
                 checklistItems = sampleChecklist,
                 checkedStepIndices = checkedStepIndices,
                 onStepCheckedChange = onStepCheckedChange,
-                onDismiss = { showChecklistDialog = false }
+                onDismiss = { showChecklistDialog = false },
+                currentSlideBoltSize = currentSlide?.boltSize,
+                currentSlideBoltPrefix = if (currentSlideIndex == 0) "Fasteners: " else "Bolt size: ",
+                stepBoltOverview = overviewStepBolts
             )
         }
 

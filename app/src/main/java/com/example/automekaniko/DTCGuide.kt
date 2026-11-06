@@ -17,7 +17,8 @@ data class DtcSlide(
     val removeFirst: String? = null,
     val teardownPath: String? = null,
     val targetPartName: String? = null,
-    val targetPartLocationNote: String? = null
+    val targetPartLocationNote: String? = null,
+    val boltSize: String? = null
 )
 
 data class DtcGuide(

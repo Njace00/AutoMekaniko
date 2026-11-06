@@ -54,7 +54,8 @@ class MAINTAINANCEActivity : AppCompatActivity() {
         val removeFirst: String? = null,
         val teardownPath: String? = null,
         val targetPartName: String? = null,
-        val targetPartLocationNote: String? = null
+        val targetPartLocationNote: String? = null,
+        val boltSize: String? = null
     )
 
     private var maintenanceGuidesList: List<MaintenanceGuide> = emptyList()

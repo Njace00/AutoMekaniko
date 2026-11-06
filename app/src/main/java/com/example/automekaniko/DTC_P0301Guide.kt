@@ -13,7 +13,7 @@ val P0301Guide = DtcGuide(
     glbFile     = "DTC P0301 Misfire (SparkPlug Change).glb",
     animationClipStartTimes = listOf(f(0)),
     vehicleId   = VehicleManager.VIOS.id,
-    requiredTools = listOf("OBD2 Scanner", "10mm Socket", "5/8 Spark Plug Socket & Extension", "Torque Wrench", "Dielectric Grease"),
+    requiredTools = listOf("OBD2 Scanner", "8mm & 10mm Sockets", "5/8\" (16mm) Spark Plug Socket & Extension", "Torque Wrench", "Dielectric Grease"),
     estimatedTime = "30–40 mins",
     difficulty  = "Moderate",
     prerequisites = listOf(
@@ -32,10 +32,23 @@ val P0301Guide = DtcGuide(
             animationStartTime = f(0),
             animationTime      = f(0),
             animationDurationMs = 650L,
+            boltSize           = "10mm Cover · 8mm/10mm Coil · 16mm (5/8\") Plug",
             steps              = listOf(
-                ChecklistStep("Ensure the engine is cool and the ignition is off", "Working on a hot engine can cause severe burns. Wait at least 30 minutes."),
-                ChecklistStep("Open the hood and visually inspect the engine bay", "Look for loose wires, signs of rodents, or obvious fluid leaks."),
-                ChecklistStep("Locate cylinder 1 — the first cylinder nearest the front of the engine", "Cylinder 1 is almost always the one closest to the drive belt/pulley side.")
+                ChecklistStep(
+                    label = "Ensure the engine is cool and the ignition is off",
+                    info = "Working on a hot engine can cause severe burns. Wait at least 30 minutes.",
+                    boltSize = "10mm Hex Nut (Negative battery clamp, if disconnecting)"
+                ),
+                ChecklistStep(
+                    label = "Open the hood and visually inspect the engine bay",
+                    info = "Look for loose wires, signs of rodents, or obvious fluid leaks.",
+                    boltSize = "No bolts (Manual hood latch & prop rod)"
+                ),
+                ChecklistStep(
+                    label = "Locate cylinder 1 — the first cylinder nearest the front of the engine",
+                    info = "Cylinder 1 is almost always the one closest to the drive belt/pulley side.",
+                    boltSize = "Ref: 10mm Cover Bolts & 8mm/10mm Coil Bolt"
+                )
             ),
             infoTitle = "P0301 Diagnostic Encyclopedia",
             infoItems = listOf(
@@ -58,10 +71,23 @@ val P0301Guide = DtcGuide(
             animationDurationMs = 1500L,
             targetPartName     = "Engine Beauty Cover",
             targetPartLocationNote = "Black plastic shroud directly over the cylinder head",
+            boltSize           = "10mm Hex Bolts (2× M6 × 1.0)",
             steps              = listOf(
-                ChecklistStep("Locate the plastic engine top cover", "This is the large plastic shroud on top of the actual engine."),
-                ChecklistStep("Unclip or unscrew the cover retaining bolts", "Usually 10mm bolts or simple push-clips."),
-                ChecklistStep("Lift and set the cover aside in a safe place", "Avoid placing it on the ground where it can be stepped on.")
+                ChecklistStep(
+                    label = "Locate the plastic engine top cover",
+                    info = "This is the large plastic shroud on top of the actual engine.",
+                    boltSize = "No bolts (Visual check)"
+                ),
+                ChecklistStep(
+                    label = "Unclip or unscrew the cover retaining bolts",
+                    info = "Usually 10mm bolts or simple push-clips.",
+                    boltSize = "10mm Hex Socket (2× M6 bolts / cap nuts)"
+                ),
+                ChecklistStep(
+                    label = "Lift and set the cover aside in a safe place",
+                    info = "Avoid placing it on the ground where it can be stepped on.",
+                    boltSize = "No bolts (Rubber grommet pull-pins)"
+                )
             ),
             infoTitle = "Engine Cover Removal",
             infoItems = listOf(
@@ -82,11 +108,29 @@ val P0301Guide = DtcGuide(
             animationDurationMs = 650L,
             targetPartName     = "Ignition Coil #1",
             targetPartLocationNote = "Front-most coil pack secured with 8mm bolt",
+            boltSize           = "8mm / 10mm Hex Bolt (1× M6 × 1.0)",
             steps              = listOf(
-                ChecklistStep("Locate the ignition coil on cylinder 1", "It's the component connected to the electrical wire going into the engine head."),
-                ChecklistStep("Press the tab and disconnect the electrical connector", "Be gentle; these plastic tabs can become brittle and break easily.", warning = "Pull only by the plastic housing, never pull directly on the wires!"),
-                ChecklistStep("Remove the coil retaining bolt using an 8mm socket", "Keep the bolt with the coil so it doesn't get mixed up."),
-                ChecklistStep("Pull the coil straight up and out of the spark plug well", "You might feel some resistance from the rubber boot; just pull steadily.")
+                ChecklistStep(
+                    label = "Locate the ignition coil on cylinder 1",
+                    info = "It's the component connected to the electrical wire going into the engine head.",
+                    boltSize = "No bolts (Visual check)"
+                ),
+                ChecklistStep(
+                    label = "Press the tab and disconnect the electrical connector",
+                    info = "Be gentle; these plastic tabs can become brittle and break easily.",
+                    warning = "Pull only by the plastic housing, never pull directly on the wires!",
+                    boltSize = "No bolts (Push-tab harness clip)"
+                ),
+                ChecklistStep(
+                    label = "Remove the coil retaining bolt using an 8mm socket",
+                    info = "Keep the bolt with the coil so it doesn't get mixed up (some OEM Vios coils use a 10mm head).",
+                    boltSize = "8mm / 10mm Hex Flange Bolt (1× M6 × 1.0)"
+                ),
+                ChecklistStep(
+                    label = "Pull the coil straight up and out of the spark plug well",
+                    info = "You might feel some resistance from the rubber boot; just pull steadily.",
+                    boltSize = "No bolts (Pull straight upward)"
+                )
             )
         ),
 
@@ -101,10 +145,23 @@ val P0301Guide = DtcGuide(
             animationDurationMs = 1500L,
             targetPartName     = "Spark Plug #1",
             targetPartLocationNote = "Deep inside cylinder #1 well",
+            boltSize           = "16mm (5/8\") Spark Plug Hex",
             steps              = listOf(
-                ChecklistStep("Attach 5/8 spark plug socket to extension bar", "Ensure socket has rubber insert to hold the plug."),
-                ChecklistStep("Lower socket into well and loosen counter-clockwise", "Turn steadily until threads disengage completely."),
-                ChecklistStep("Lift spark plug out carefully", "Inspect electrode for black soot, oil, or worn gap.")
+                ChecklistStep(
+                    label = "Attach 5/8 spark plug socket to extension bar",
+                    info = "Ensure socket has rubber insert or magnet to hold the plug.",
+                    boltSize = "16mm (5/8\") Deep Spark Plug Socket"
+                ),
+                ChecklistStep(
+                    label = "Lower socket into well and loosen counter-clockwise",
+                    info = "Turn steadily until threads disengage completely.",
+                    boltSize = "16mm (5/8\") Hex (M12 × 1.25 plug thread)"
+                ),
+                ChecklistStep(
+                    label = "Lift spark plug out carefully",
+                    info = "Inspect electrode for black soot, oil, or worn gap.",
+                    boltSize = "No bolts (Magnetic / rubber socket lift)"
+                )
             )
         ),
 
@@ -119,10 +176,23 @@ val P0301Guide = DtcGuide(
             animationDurationMs = 1500L,
             targetPartName     = "New Spark Plug #1",
             targetPartLocationNote = "Torqued to 18–25 Nm (13–18 lb-ft)",
+            boltSize           = "16mm (5/8\") Hex · 18–25 Nm",
             steps              = listOf(
-                ChecklistStep("Check new plug gap with feeler gauge (1.1mm)", "Adjust electrode gently if out of spec."),
-                ChecklistStep("Hand-thread new spark plug clockwise", "Hand-threading prevents cross-threading aluminum cylinder head threads."),
-                ChecklistStep("Torque with torque wrench to 18–25 Nm (13–18 lb-ft)", "Do not over-tighten!")
+                ChecklistStep(
+                    label = "Check new plug gap with feeler gauge (1.1mm)",
+                    info = "Adjust electrode gently if out of spec.",
+                    boltSize = "No bolts (1.1mm / 0.044\" wire gauge)"
+                ),
+                ChecklistStep(
+                    label = "Hand-thread new spark plug clockwise",
+                    info = "Hand-threading prevents cross-threading aluminum cylinder head threads.",
+                    boltSize = "16mm (5/8\") Socket + Extension (Hand-only)"
+                ),
+                ChecklistStep(
+                    label = "Torque with torque wrench to 18–25 Nm (13–18 lb-ft)",
+                    info = "Do not over-tighten!",
+                    boltSize = "16mm (5/8\") Hex · Torque: 18–25 Nm"
+                )
             )
         ),
 
@@ -137,10 +207,23 @@ val P0301Guide = DtcGuide(
             animationDurationMs = 1500L,
             targetPartName     = "Ignition Coil #1",
             targetPartLocationNote = "Reinstalled & harness clipped",
+            boltSize           = "8mm / 10mm Hex Bolt · 9 Nm",
             steps              = listOf(
-                ChecklistStep("Apply small dab of dielectric grease inside coil boot", "Prevents moisture ingress and flashover."),
-                ChecklistStep("Push coil firmly onto spark plug tip", "Ensure it seats fully into the well."),
-                ChecklistStep("Tighten 8mm retaining bolt and click harness connector", "Listen for audible click from plastic harness latch.")
+                ChecklistStep(
+                    label = "Apply small dab of dielectric grease inside coil boot",
+                    info = "Prevents moisture ingress and flashover.",
+                    boltSize = "No bolts (Boot prep)"
+                ),
+                ChecklistStep(
+                    label = "Push coil firmly onto spark plug tip",
+                    info = "Ensure it seats fully into the well.",
+                    boltSize = "No bolts (Press-fit rubber boot)"
+                ),
+                ChecklistStep(
+                    label = "Tighten 8mm retaining bolt and click harness connector",
+                    info = "Listen for audible click from plastic harness latch, then reinstall 10mm engine cover bolts.",
+                    boltSize = "8mm / 10mm Coil Bolt (9 Nm) + 10mm Cover Bolts"
+                )
             )
         )
     )

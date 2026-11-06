@@ -13,7 +13,7 @@ val WigoP0100Guide = DtcGuide(
     glbFile     = "wigo.glb",
     animationClipStartTimes = listOf(f(0)),
     vehicleId   = VehicleManager.WIGO.id,
-    requiredTools = listOf("OBD2 Scanner", "10mm Socket", "MAF Cleaner Spray", "Microfiber Cloth"),
+    requiredTools = listOf("OBD2 Scanner", "10mm Socket & Phillips #2 Driver", "MAF Cleaner Spray", "Microfiber Cloth"),
     estimatedTime = "15–20 mins",
     difficulty  = "Easy",
     prerequisites = listOf(
@@ -29,10 +29,23 @@ val WigoP0100Guide = DtcGuide(
             animationStartTime = f(0),
             animationTime      = f(0),
             animationDurationMs = 650L,
+            boltSize           = "Phillips #2 MAF Screws (2×) · 10mm Airbox Bolts",
             steps              = listOf(
-                ChecklistStep("Open Wigo Hood", "Secure the hood prop rod firmly into the designated slot."),
-                ChecklistStep("Locate MAF Sensor", "The MAF sensor is mounted on the air intake tube behind the air filter box."),
-                ChecklistStep("Inspect Wiring Harness", "Check for loose, corroded, or frayed wires leading to the sensor connector.")
+                ChecklistStep(
+                    label = "Open Wigo Hood",
+                    info = "Secure the hood prop rod firmly into the designated slot.",
+                    boltSize = "No bolts (Manual hood release & prop rod)"
+                ),
+                ChecklistStep(
+                    label = "Locate MAF Sensor",
+                    info = "The MAF sensor is mounted on the air intake tube behind the air filter box.",
+                    boltSize = "Phillips #2 / 8mm Hex Screws (2× M4 sensor screws)"
+                ),
+                ChecklistStep(
+                    label = "Inspect Wiring Harness",
+                    info = "Check for loose, corroded, or frayed wires leading to the sensor connector.",
+                    boltSize = "10mm Hex Nut (Negative battery clamp if resetting)"
+                )
             ),
             infoTitle = "Wigo P0100 Diagnostics",
             infoItems = listOf(
