@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Rear/Secondary Brake Pad Backing Plate -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M12,12 C12,8 52,8 52,12 L56,24 C56,26 54,28 50,28 L14,28 C10,28 8,26 8,24 Z" />
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M14,14 L50,14 L50,24 L14,24 Z" />
+
+    <!-- Primary Front Ceramic Brake Pad Body -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M10,26 C10,22 54,22 54,26 L60,42 C60,45 56,48 50,48 L14,48 C8,48 4,45 4,42 Z" />
+
+    <!-- Red Brembo Anti-Squeal Shim Cover Plate -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M12,28 C12,25 52,25 52,28 L56,40 C56,43 52,45 48,45 L16,45 C12,45 8,43 8,40 Z" />
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M32,28 L52,28 L56,40 L32,40 Z" />
+
+    <!-- Brembo Text Accent Markings -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,34 L42,34 L42,36 L22,36 Z" />
+
+    <!-- Metallic Wear Indicator Clip Spring (Bottom Right) -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M50,45 L58,45 L56,58 L52,58 L54,49 L48,49 Z" />
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M54,45 L58,45 L56,58 L54,58 Z" />
+</vector>

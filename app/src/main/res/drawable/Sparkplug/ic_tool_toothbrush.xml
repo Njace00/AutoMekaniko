@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Top Toothbrush 1 (Blue/Black) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M6,16 L44,16 C46,16 48,14 50,14 L58,14 L58,18 L50,18 C48,18 46,20 44,20 L6,20 Z" />
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M18,16 L28,16 L28,20 L18,20 Z" />
+    <!-- Bristles 1 -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M50,8 L58,8 L58,14 L50,14 Z" />
+
+    <!-- Middle Toothbrush 2 (White/Green) -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M6,28 L44,28 C46,28 48,26 50,26 L58,26 L58,30 L50,30 C48,30 46,32 44,32 L6,32 Z" />
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M18,28 L28,28 L28,32 L18,32 Z" />
+    <!-- Bristles 2 -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M50,20 L58,20 L58,26 L50,26 Z" />
+
+    <!-- Bottom Toothbrush 3 (Pink/Black) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M6,40 L44,40 C46,40 48,38 50,38 L58,38 L58,42 L50,42 C48,42 46,44 44,44 L6,44 Z" />
+    <path
+        android:fillColor="#D81B60"
+        android:pathData="M18,40 L28,40 L28,44 L18,44 Z" />
+    <!-- Bristles 3 -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M50,32 L58,32 L58,38 L50,38 Z" />
+</vector>

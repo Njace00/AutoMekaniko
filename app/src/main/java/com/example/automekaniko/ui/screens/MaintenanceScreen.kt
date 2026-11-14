@@ -97,6 +97,7 @@ fun MaintenanceScreen(
     var showToolsPrepDialog by remember { mutableStateOf(false) }
     var showChecklistDialog by remember { mutableStateOf(false) }
     var showInfoDialog by remember { mutableStateOf(false) }
+    var hasCompletedPrepForCurrentGuide by remember(selectedMaintenanceGuide) { mutableStateOf(false) }
 
     val haptic = LocalHapticFeedback.current
     val vehicleDisplayName = activeVehicle.name.replace("Toyota ", "")
@@ -778,7 +779,11 @@ fun MaintenanceScreen(
                 estTimeText = selectedMaintenanceGuide.estimatedTime,
                 toolsList = selectedMaintenanceGuide.requiredTools,
                 safetyChecklist = selectedMaintenanceGuide.prerequisites,
-                onReadyStart = { showToolsPrepDialog = false },
+                showSafetyChecklist = !hasCompletedPrepForCurrentGuide,
+                onReadyStart = {
+                    hasCompletedPrepForCurrentGuide = true
+                    showToolsPrepDialog = false
+                },
                 onDismiss = { showToolsPrepDialog = false }
             )
         }

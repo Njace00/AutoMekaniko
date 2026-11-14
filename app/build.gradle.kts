@@ -35,6 +35,8 @@ android {
         viewBinding = true
         compose = true
     }
+
+
 }
 
 dependencies {

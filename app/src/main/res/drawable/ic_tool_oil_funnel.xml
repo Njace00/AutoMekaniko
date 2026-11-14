@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Red Top Mouth Cone Funnel Body -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M8,12 L56,12 L38,40 L26,40 Z" />
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M32,12 L56,12 L38,40 L32,40 Z" />
+    <!-- Funnel Top Rim Lip -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M6,8 L58,8 L56,12 L8,12 Z" />
+    <!-- Side Hanging Loop Handle -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M4,10 L8,10 L8,16 L4,16 C2,16 2,10 4,10 Z" />
+
+    <!-- Lower Narrow Spout Tube -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M27,40 L37,40 L34,60 L30,60 Z" />
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M32,40 L37,40 L34,60 L32,60 Z" />
+</vector>

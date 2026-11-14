@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Main Folded Blue Microfiber Cloth -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M10,18 L54,14 L58,46 L14,50 Z" />
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M34,16 L54,14 L58,46 L38,48 Z" />
+    <!-- Stitched Edge Border -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M10,18 L54,14 L58,46 L14,50 Z M12,20 L15,48 L56,44 L52,16 Z" />
+    <!-- Soft Texture Crease Lines -->
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M18,24 L48,21 M20,32 L50,29 M22,40 L52,37"
+        android:strokeWidth="1.5"
+        android:strokeColor="#42A5F5" />
+</vector>

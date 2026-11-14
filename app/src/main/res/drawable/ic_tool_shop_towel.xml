@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Main Folded Dark Gray Shop Towel Cloth Body -->
+    <path
+        android:fillColor="#546E7A"
+        android:pathData="M12,16 L52,12 L56,48 L16,52 Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M34,14 L52,12 L56,48 L38,50 Z" />
+    <!-- Stitched Edge Border -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M12,16 L52,12 L56,48 L16,52 Z M14,18 L17,50 L54,46 L50,14 Z" />
+    <!-- Texture Fabric Folds -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M18,22 L46,19 M20,30 L48,27 M22,38 L50,35"
+        android:strokeWidth="1.5"
+        android:strokeColor="#78909C" />
+</vector>

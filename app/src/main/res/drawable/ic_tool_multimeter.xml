@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Yellow Multimeter Body Shell -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M16,6 C13.8,6 12,7.8 12,10 L12,54 C12,56.2 13.8,58 16,58 L48,58 C50.2,58 52,56.2 52,54 L52,10 C52,7.8 50.2,6 48,6 Z" />
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M32,6 L48,6 C50.2,6 52,7.8 52,10 L52,54 C52,56.2 50.2,58 48,58 L32,58 Z" />
+    <!-- LCD Display Bezel (Dark Gray) -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M16,10 L48,10 L48,26 L16,26 Z" />
+    <!-- LCD Screen Light Window -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M18,12 L46,12 L46,24 L18,24 Z" />
+    <!-- Digital Voltage 12.50V Display Markings -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M22,14 L24,14 L24,22 M27,14 L33,14 L33,18 L27,18 L27,22 L33,22 M35,21.5 L36,21.5 L36,22.5 L35,22.5 M38,14 L44,14 L44,18 L38,18 L38,22 L44,22"
+        android:strokeWidth="1.5"
+        android:strokeColor="#263238" />
+    <!-- Rotary Function Selector Dial -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M32,32 C26.5,32 22,36.5 22,42 C22,47.5 26.5,52 32,52 C37.5,52 42,47.5 42,42 C42,36.5 37.5,32 32,32 Z" />
+    <!-- Dial Pointer Indicator -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M30,34 L34,34 L32,40 Z" />
+    <!-- Jack Terminals & Leads (Red & Black) -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M20,54 A3,3 0 1,1 20,53.9 M20,57 L20,62 L12,62"
+        android:strokeWidth="2"
+        android:strokeColor="#E53935" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M44,54 A3,3 0 1,1 44,53.9 M44,57 L44,62 L52,62"
+        android:strokeWidth="2"
+        android:strokeColor="#212121" />
+</vector>

@@ -10,7 +10,12 @@ val BatteryReplacementGuide = MaintenanceGuide(
     name = "Battery Replacement",
     glbFile = "BatteryReplacement.glb",
     vehicleId = VehicleManager.VIOS.id,
-    requiredTools = listOf("10mm & 12mm Wrench / Sockets", "Wire Terminal Brush", "Safety Goggles & Gloves", "New 12V Battery"),
+    requiredTools = listOf(
+        "Stanley / Toptul 10mm & 12mm Wrench/Sockets",
+        "Wire Terminal Brush",
+        "Heavy-Duty Safety Gloves",
+        "New 12V Car Battery"
+    ),
     estimatedTime = "20–25 mins",
     difficulty = "Moderate",
     prerequisites = listOf(

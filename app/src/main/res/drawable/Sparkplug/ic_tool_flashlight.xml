@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Knurled Black Aluminum Barrel Tube Body -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M24,28 L56,12 L60,20 L28,36 Z" />
+    <path
+        android:fillColor="#424242"
+        android:pathData="M40,20 L56,12 L60,20 L44,28 Z" />
+    <!-- Knurled Grip Texture Lines -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M30,27 L34,35 M36,24 L40,32 M42,21 L46,29 M48,18 L52,26"
+        android:strokeWidth="1.5"
+        android:strokeColor="#37474F" />
+
+    <!-- Beveled Front Head Base -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M16,32 L26,27 L30,35 L20,40 Z" />
+
+    <!-- Flashlight Bezel Head Ring -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M8,36 L18,31 L22,39 L12,44 Z" />
+
+    <!-- Bright LED Light Beam Reflector Cone -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M6,37 L14,33 L18,41 L10,45 Z" />
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M1,42 L10,38 L14,46 L5,50 Z" />
+</vector>

@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Left Canister Filter (Black Spin-On Canister) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M6,20 L30,20 L30,56 L6,56 Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M18,20 L30,20 L30,56 L18,56 Z" />
+    <!-- Filter Baseplate & Gasket Rubber Ring -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M8,16 L28,16 L30,20 L6,20 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M12,14 L24,14 L24,16 L12,16 Z" />
+
+    <!-- Right Yellow Paper Cartridge Element -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M36,20 L58,20 L58,56 L36,56 Z" />
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M47,20 L58,20 L58,56 L47,56 Z" />
+    <!-- Paper Pleat Ribs -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M39,20 L39,56 M42,20 L42,56 M45,20 L45,56 M48,20 L48,56 M51,20 L51,56 M54,20 L54,56"
+        android:strokeWidth="1"
+        android:strokeColor="#37474F" />
+    <!-- Top & Bottom Metal Endcaps -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M34,16 L60,16 L60,20 L34,20 Z M34,56 L60,56 L60,60 L34,60 Z" />
+</vector>

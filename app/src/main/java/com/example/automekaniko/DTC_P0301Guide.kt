@@ -13,7 +13,16 @@ val P0301Guide = DtcGuide(
     glbFile     = "DTC P0301 Misfire (SparkPlug Change).glb",
     animationClipStartTimes = listOf(f(0)),
     vehicleId   = VehicleManager.VIOS.id,
-    requiredTools = listOf("OBD2 Scanner", "8mm & 10mm Sockets", "5/8\" (16mm) Spark Plug Socket & Extension", "Torque Wrench", "Dielectric Grease"),
+    requiredTools = listOf(
+        "Stanley / Toptul Screwdriver",
+        "Toptul / Stanley Gap Gauge",
+        "Toptul / King Tony 8mm & 10mm Sockets",
+        "NGK / Denso Spark Plug",
+        "Toptul 5/8\" (16mm) Spark Plug Socket",
+        "Toptul / Stanley Torque Wrench",
+        "Toptul Universal Joint & Extension",
+        "Permatex Dielectric Grease"
+    ),
     estimatedTime = "30–40 mins",
     difficulty  = "Moderate",
     prerequisites = listOf(
@@ -53,6 +62,8 @@ val P0301Guide = DtcGuide(
             infoTitle = "P0301 Diagnostic Encyclopedia",
             infoItems = listOf(
                 MAINTAINANCEActivity.InfoItem("Symptoms", "Flashing Check Engine Light, engine vibration at idle, hesitation during acceleration, smell of unburnt fuel from exhaust."),
+                MAINTAINANCEActivity.InfoItem("Spark Plug Replacement Mileage", "Copper/Nickel: 30,000–45,000 km (20k–30k mi). Single Platinum: 80,000–100,000 km (50k–60k mi). Double Iridium / OEM Laser Iridium: 100,000–160,000 km (60k–100k mi). Replace immediately if electrode tip is eroded or fouled."),
+                MAINTAINANCEActivity.InfoItem("Tool Usage Guidelines", "Use 5/8\" spark plug socket with internal rubber/magnetic retainer to lift/lower plug safely. Hand-thread new plug clockwise before torquing to 18–25 Nm. Apply dielectric grease inside coil boot tip."),
                 MAINTAINANCEActivity.InfoItem("Coil Swap Test", "Swap Coil #1 with Coil #2. Clear DTC and test drive. If code changes to P0302, Coil #1 is bad! If it stays P0301, check spark plug/injector."),
                 MAINTAINANCEActivity.InfoItem("Multimeter Spec", "Coil Primary Resistance: 0.5–1.2 Ω across terminals 1 & 2. Secondary: 10k–16k Ω. Replace if out of range."),
                 MAINTAINANCEActivity.InfoItem("Plug Gap & Torque", "Set gap to 1.1mm (0.044 in) with wire gauge. Torque plug to 18–25 Nm (13–18 lb-ft) into aluminum cylinder head."),

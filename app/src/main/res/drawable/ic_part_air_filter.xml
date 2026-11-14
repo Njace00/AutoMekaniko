@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Black Molded Rubber Outer Perimeter Frame -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M6,16 L58,16 L58,48 L6,48 Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M32,16 L58,16 L58,48 L32,48 Z" />
+    <!-- Inner Frame Sealing Lip -->
+    <path
+        android:fillColor="#1C2833"
+        android:pathData="M10,20 L54,20 L54,44 L10,44 Z" />
+
+    <!-- Blue Pleated Synthetic Performance Fabric Mesh -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M12,22 L52,22 L52,42 L12,42 Z" />
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M32,22 L52,22 L52,42 L32,42 Z" />
+
+    <!-- Vertical Pleat Ridges -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M16,22 L16,42 M20,22 L20,42 M24,22 L24,42 M28,22 L28,42 M32,22 L32,42 M36,22 L36,42 M40,22 L40,42 M44,22 L44,42 M48,22 L48,42"
+        android:strokeWidth="1.5"
+        android:strokeColor="#0D47A1" />
+</vector>

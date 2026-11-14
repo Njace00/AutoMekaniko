@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Red Aerosol Spray Cap -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M25,4 L39,4 L39,12 L25,12 Z" />
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M32,4 L39,4 L39,12 L32,12 Z" />
+    <!-- Metal Valve Neck -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M23,12 L41,12 L43,18 L21,18 Z" />
+    <!-- Blue/Silver Can Body -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M18,18 L46,18 L46,58 L18,58 Z" />
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M32,18 L46,18 L46,58 L32,58 Z" />
+    <!-- Yellow WD-40 Specialist Shield Logo -->
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M21,22 L43,22 L43,30 L21,30 Z" />
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M23,24 L41,24 L41,28 L23,28 Z" />
+    <!-- Red Throttle Body Cleaner Text Label -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M20,33 L44,33 L44,43 L20,43 Z" />
+    <!-- Silver Bottom Band -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M18,48 L46,48 L46,58 L18,58 Z" />
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M32,48 L46,48 L46,58 L32,58 Z" />
+</vector>

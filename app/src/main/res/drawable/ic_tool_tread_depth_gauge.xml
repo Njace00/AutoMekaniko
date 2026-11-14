@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Green Stop Collar Base -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M6,40 L16,56 L24,52 L14,36 Z" />
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M14,36 L24,52 L22,53 L12,37 Z" />
+    <!-- Metallic Probe Pin -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M4,52 L8,58 L12,54 L8,48 Z" />
+
+    <!-- Chrome Main Body Barrel Cylinder -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M14,36 L40,20 L44,26 L18,42 Z" />
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M27,28 L40,20 L44,26 L31,34 Z" />
+    <!-- Pocket Clip -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M20,38 L32,30 L31,28 L19,36 Z" />
+
+    <!-- White Sliding Measurement Scale Barrel -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M40,20 L56,10 L60,16 L44,26 Z" />
+    <!-- Scale Markings (32nds / mm) -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M43,18 L46,23 M47,15 L50,20 M51,13 L54,18 M55,10 L58,15"
+        android:strokeWidth="1.5"
+        android:strokeColor="#263238" />
+</vector>

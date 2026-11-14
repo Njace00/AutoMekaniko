@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Female Socket Drive End -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M10,24 L28,14 L34,22 L16,32 Z" />
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M19,19 L28,14 L34,22 L25,27 Z" />
+    <!-- Swivel Yoke Clevis Pin (Hinge Joint) -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M24,26 L38,18 L46,30 L32,38 Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M31,25 A4,4 0 1,1 31,24.9" />
+    <!-- Male Square Drive Tang End -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M36,36 L52,26 L58,34 L42,44 Z" />
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M44,31 L52,26 L58,34 L50,39 Z" />
+    <!-- Retaining Ball Detent -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M48,30 A2,2 0 1,1 48,29.9" />
+</vector>

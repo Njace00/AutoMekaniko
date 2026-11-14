@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Top Terminal Stud -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M29,4 L35,4 L34,10 L30,10 Z" />
+    <!-- Ceramic Ribbed Insulator Body (White) -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M26,10 L38,10 L38,28 L26,28 Z" />
+    <!-- Ceramic Rib Rings -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M24,13 L40,13 L40,15 L24,15 Z M24,18 L40,18 L40,20 L24,20 Z M24,23 L40,23 L40,25 L24,25 Z" />
+    <!-- Hex Metal Shell Nut -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M22,28 L42,28 L40,36 L24,36 Z" />
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M32,28 L42,28 L40,36 L32,36 Z" />
+    <!-- Threaded Metal Cylinder -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M25,36 L39,36 L39,54 L25,54 Z" />
+    <!-- Thread Lines -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M25,39 L39,39 L39,40 L25,40 Z M25,43 L39,43 L39,44 L25,44 Z M25,47 L39,47 L39,48 L25,48 Z M25,51 L39,51 L39,52 L25,52 Z" />
+    <!-- Center Electrode Tip -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M30,54 L34,54 L34,58 L30,58 Z" />
+    <!-- Curved Ground Electrode -->
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M36,54 L38,54 L38,60 L31,60 L31,58.5 L36.5,58.5 Z" />
+</vector>

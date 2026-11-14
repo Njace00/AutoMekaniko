@@ -97,6 +97,7 @@ fun DtcScreen(
     var showToolsPrepDialog by remember { mutableStateOf(false) }
     var showChecklistDialog by remember { mutableStateOf(false) }
     var showInfoDialog by remember { mutableStateOf(false) }
+    var hasCompletedPrepForCurrentGuide by remember(selectedDtcGuide) { mutableStateOf(false) }
 
     val haptic = LocalHapticFeedback.current
     val vehicleDisplayName = activeVehicle.name.replace("Toyota ", "")
@@ -778,7 +779,11 @@ fun DtcScreen(
                 estTimeText = selectedDtcGuide.estimatedTime,
                 toolsList = selectedDtcGuide.requiredTools,
                 safetyChecklist = selectedDtcGuide.prerequisites,
-                onReadyStart = { showToolsPrepDialog = false },
+                showSafetyChecklist = !hasCompletedPrepForCurrentGuide,
+                onReadyStart = {
+                    hasCompletedPrepForCurrentGuide = true
+                    showToolsPrepDialog = false
+                },
                 onDismiss = { showToolsPrepDialog = false }
             )
         }

@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Steel Band Strap Ring -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M24,4 C14,4 6,12 6,22 C6,32 14,40 24,40 C34,40 42,32 42,22 C42,12 34,4 24,4 Z M24,10 C30.6,10 36,15.4 36,22 C36,28.6 30.6,34 24,34 C17.4,34 12,28.6 12,22 C12,15.4 17.4,10 24,10 Z" />
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M24,4 C34,4 42,12 42,22 C42,32 34,40 24,40 Z M24,10 C30.6,10 36,15.4 36,22 Z" />
+
+    <!-- Adjustable Pivot Clamp Mount -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M34,16 L48,16 L46,28 L32,28 Z" />
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M44,18 A2,2 0 1,1 44,17.9 M42,24 A2,2 0 1,1 42,23.9"
+        android:strokeWidth="1"
+        android:strokeColor="#ECEFF1" />
+
+    <!-- Top Adjustment Bolt Head -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M44,8 L50,8 L50,16 L44,16 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M45,4 L49,4 L49,8 L45,8 Z" />
+
+    <!-- Black Handle Lever -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M42,26 L30,58 L24,56 L36,24 Z" />
+    <path
+        android:fillColor="#424242"
+        android:pathData="M38,26 L27,57 L24,56 L35,25 Z" />
+</vector>

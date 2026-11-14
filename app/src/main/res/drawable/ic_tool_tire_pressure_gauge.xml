@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Flexible Air Hose Loop -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M30,30 C12,30 8,50 28,58 C46,65 58,40 50,24 C44,12 36,4 32,4"
+        android:strokeWidth="4"
+        android:strokeColor="#212121" />
+    <path
+        android:fillColor="#424242"
+        android:pathData="M30,30 C12,30 8,50 28,58 C46,65 58,40 50,24 C44,12 36,4 32,4"
+        android:strokeWidth="2"
+        android:strokeColor="#424242" />
+    <!-- Brass Hose Air Chuck Fitting -->
+    <path
+        android:fillColor="#FBC02D"
+        android:pathData="M28,2 L36,2 L34,8 L30,8 Z" />
+
+    <!-- Rubberized Pressure Dial Gauge Body (Round) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M26,14 C15.5,14 7,22.5 7,33 C7,43.5 15.5,52 26,52 C36.5,52 45,43.5 45,33 C45,22.5 36.5,14 26,14 Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M26,14 C36.5,14 45,22.5 45,33 C45,43.5 36.5,52 26,52 Z" />
+    <!-- White Gauge Face -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M26,19 C18.3,19 12,25.3 12,33 C12,40.7 18.3,47 26,47 C33.7,47 40,40.7 40,33 C40,25.3 33.7,19 26,19 Z" />
+    <!-- PSI Markings & Pointer Needle -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M18,33 L21,33 M26,25 L26,28 M34,33 L31,33 M20,27 L23,29 M32,27 L29,29"
+        android:strokeWidth="1.5"
+        android:strokeColor="#263238" />
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M26,33 L33,26"
+        android:strokeWidth="2"
+        android:strokeColor="#E53935" />
+
+    <!-- Handle & Trigger Body -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M38,30 L48,30 L46,50 L40,50 Z" />
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M48,32 L54,26 L52,42 L46,42 Z" />
+</vector>

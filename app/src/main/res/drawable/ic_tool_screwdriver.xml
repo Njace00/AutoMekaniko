@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Shaft -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M27,24 L37,24 L35,52 L29,52 Z" />
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M32,24 L37,24 L35,52 L32,52 Z" />
+    <!-- Flat Blade Tip -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M28.5,52 L35.5,52 L34,58 L30,58 Z" />
+    <!-- Blue Collar -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M25,18 C25,18 24,24 27,25 C30,26 34,26 37,25 C40,24 39,18 39,18 Z" />
+    <!-- Black Handle Body -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M26,4 C24,4 23,7 24,12 C25,15 25,18 25,18 L39,18 C39,18 39,15 40,12 C41,7 40,4 38,4 Z" />
+    <!-- Handle Highlight -->
+    <path
+        android:fillColor="#424242"
+        android:pathData="M30,4 C29,4 28,7 29,12 C29.5,14 30,17 30,18 L34,18 C34,17 34.5,14 35,12 C36,7 35,4 34,4 Z" />
+</vector>

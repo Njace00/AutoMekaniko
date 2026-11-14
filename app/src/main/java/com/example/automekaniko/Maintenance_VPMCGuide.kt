@@ -10,7 +10,15 @@ val VPMCGuide = MaintenanceGuide(
     name = "Vehicle Preventive Maintenance Checklist (VPMC)",
     glbFile = "VPMC(Vehicle Preventive Maintainance Checklist).glb",
     vehicleId = VehicleManager.VIOS.id,
-    requiredTools = listOf("Tire Pressure Gauge", "10mm & 21mm Wrench/Sockets (Ref)", "Tread Depth Tool / Penny", "Dipstick Rag", "Flashlight"),
+    requiredTools = listOf(
+        "Brembo / Advics Brake Pads",
+        "Toptul Tire Pressure Gauge",
+        "Toptul Tread Depth Gauge",
+        "Microtex Microfiber Rag",
+        "LED Inspection Flashlight",
+        "Prestone / Toyota Genuine Coolant",
+        "Toptul 10mm & 21mm Sockets (Ref)"
+    ),
     estimatedTime = "15–20 mins",
     difficulty = "Easy",
     prerequisites = listOf(
@@ -192,8 +200,8 @@ val VPMCGuide = MaintenanceGuide(
             ),
         ),
         MaintenanceSlide(
-            title = "Water",
-            description = "Check Water Radiator Level...",
+            title = "Coolant",
+            description = "Check Coolant & Radiator Reservoir Level...",
             eye = MaintenanceVec3(-0.10f, 0.37f, -0.69f),
             lookAt = MaintenanceVec3(0.00f, -0.6f, 0.00f),
             boltSize = "Ref: 10mm Reservoir Bolt & Spring Hose Clamps",
@@ -226,8 +234,9 @@ val VPMCGuide = MaintenanceGuide(
             infoItems = listOf(
                 MaintenanceInfoItem("What to Use", "Use a 50/50 mix of distilled water and the specific coolant type (Toyota SLLC Pink) for your car."),
                 MaintenanceInfoItem("What NOT to Use", "Never use 100% tap water (causes scale) or 100% coolant (freezes/overheats easily)."),
+                MaintenanceInfoItem("Coolant Colors & Engines", "Pink (OAT/SLLC): Toyota Vios, Wigo, Lexus (160k km). Green (IAT): Pre-2004 Asian & Universal (45k km). Blue (HOAT): Honda, Nissan, Subaru. Yellow/Orange (Dex-Cool): GM, Ford, All-Makes."),
                 MaintenanceInfoItem("Reservoir Level", "Never open the radiator cap when the engine is hot. Check the plastic reservoir instead."),
-                MaintenanceInfoItem("Coolant Color", "Should be bright green, orange, or pink. If it looks rusty or oily, seek service."),
+                MaintenanceInfoItem("Coolant Color Condition", "Should be bright pink, green, or blue. If it looks rusty brown or oily, flush system immediately."),
             ),
         ),
         MaintenanceSlide(

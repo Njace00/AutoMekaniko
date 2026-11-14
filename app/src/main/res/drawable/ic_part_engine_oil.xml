@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Back Oil Jug (Black Shell Helix / Mobil 1) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M8,16 L28,16 C30,16 32,18 32,22 L32,56 L6,56 L6,22 C6,18 8,16 8,16 Z" />
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M14,10 L22,10 L22,16 L14,16 Z" />
+    <!-- Yellow Shell Scallop Badge -->
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M12,24 C12,24 16,22 20,22 C24,22 26,24 26,24 L26,34 L12,34 Z" />
+
+    <!-- Front Green Oil Jug (Castrol Magnatec) -->
+    <path
+        android:fillColor="#00695C"
+        android:pathData="M24,24 L56,24 C58,24 60,26 60,30 L60,60 L22,60 L22,30 C22,26 24,24 24,24 Z" />
+    <path
+        android:fillColor="#004D40"
+        android:pathData="M41,24 L56,24 C58,24 60,26 60,30 L60,60 L41,60 Z" />
+    <!-- Red Top Screw Cap -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M30,18 L42,18 L42,24 L30,24 Z" />
+
+    <!-- Castrol Magnatec Red/White Label -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M26,34 L56,34 L56,52 L26,52 Z" />
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M26,34 L56,34 L56,40 L26,40 Z" />
+</vector>

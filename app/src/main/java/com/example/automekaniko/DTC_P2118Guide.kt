@@ -18,7 +18,13 @@ val P2118Guide = DtcGuide(
     glbFile     = "DTC P2118 (Throttle Body).glb",
     animationClipStartTimes = listOf(f(0)),
     vehicleId   = VehicleManager.VIOS.id,
-    requiredTools = listOf("10mm & 12mm Sockets", "Throttle Body Cleaner", "Soft Toothbrush", "New Throttle Gasket", "Digital Multimeter"),
+    requiredTools = listOf(
+        "Toptul / Stanley 10mm & 12mm Sockets",
+        "WD-40 Throttle Body Cleaner",
+        "Soft Toothbrush / Cleaning Brush",
+        "Toyota Genuine Throttle Gasket",
+        "Sanwa / Uni-T Digital Multimeter"
+    ),
     estimatedTime = "40–60 mins",
     difficulty  = "Moderate",
     prerequisites = listOf(

@@ -11,7 +11,14 @@ val ChangeOilGuide = MaintenanceGuide(
     name = "Engine Oil & Filter Change",
     glbFile = "vios_engine-tutor-Wanimation_ChangeOil.glb",
     vehicleId = VehicleManager.VIOS.id,
-    requiredTools = listOf("65mm (14-Flute) Oil Filter Wrench", "14mm Socket & Ratchet", "Oil Drain Pan", "Funnel", "New Filter & Fresh Oil"),
+    requiredTools = listOf(
+        "Toptul 65mm / Strap Oil Filter Wrench",
+        "Toptul 14mm Socket & Ratchet",
+        "Oil Drain Pan",
+        "Oil Funnel",
+        "New Oil Filter",
+        "New Engine Oil"
+    ),
     estimatedTime = "30–45 mins",
     difficulty = "Moderate",
     prerequisites = listOf(

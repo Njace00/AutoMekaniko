@@ -9,7 +9,14 @@ val WigoVPMCGuide = MaintenanceGuide(
     name = "Toyota Wigo Preventive Maintenance (VPMC)",
     glbFile = "wigo.glb",
     vehicleId = VehicleManager.WIGO.id,
-    requiredTools = listOf("Tire Pressure Gauge", "10mm & 14mm Sockets (Ref)", "Dipstick Rag", "Flashlight"),
+    requiredTools = listOf(
+        "Brembo / Advics Brake Pads",
+        "Toptul Tire Pressure Gauge",
+        "Toptul Tread Depth Gauge",
+        "Microtex Microfiber Rag",
+        "LED Inspection Flashlight",
+        "Toptul 10mm & 14mm Sockets (Ref)"
+    ),
     estimatedTime = "15–20 mins",
     difficulty = "Easy",
     prerequisites = listOf(

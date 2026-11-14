@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Top White Lid & Battery Posts -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M10,14 L54,14 L58,22 L6,22 Z" />
+    <!-- Positive (+) & Negative (-) Lead Terminal Posts -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M14,6 L20,6 L19,14 L15,14 Z M44,6 L50,6 L49,14 L45,14 Z" />
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M17,8 A1.5,1.5 0 1,1 17,7.9" />
+
+    <!-- Main Black Battery Case Container -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M6,22 L58,22 L54,58 C54,60 52,62 48,62 L16,62 C12,62 10,60 10,58 Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M32,22 L58,22 L54,58 C54,60 52,62 48,62 L32,62 Z" />
+
+    <!-- Motolite Enduro 18 Blue Front Label -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M12,28 L52,28 L50,52 L14,52 Z" />
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M32,28 L52,28 L50,52 L32,52 Z" />
+    <!-- Motolite Red Badge -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M16,32 L36,32 L36,38 L16,38 Z" />
+    <!-- ENDURO 18 White Text -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,42 L48,42 L48,46 L16,46 Z" />
+</vector>

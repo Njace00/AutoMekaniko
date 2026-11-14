@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Torque Wrench Head -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M14,10 C9,10 5,14 5,19 C5,24 9,28 14,28 L20,26 L20,12 Z" />
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M14,10 C19,10 23,14 23,19 C23,24 19,28 14,28 Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M14,14 C11.2,14 9,16.2 9,19 C9,21.8 11.2,24 14,24 C16.8,24 19,21.8 19,19 C19,16.2 16.8,14 14,14 Z" />
+    <!-- Steel Shaft -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M20,16 L44,16 L44,22 L20,22 Z" />
+    <!-- Torque Scale markings -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M28,16 L28,22 M32,16 L32,22 M36,16 L36,22 M40,16 L40,22"
+        android:strokeWidth="1.5"
+        android:strokeColor="#37474F" />
+    <!-- Micrometer Adjustment Barrel & Lock Collar -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M44,15 L48,15 L48,23 L44,23 Z" />
+    <!-- Black Knurled Handle Grip -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M48,14 L60,14 L59,24 L48,24 Z" />
+    <path
+        android:fillColor="#424242"
+        android:pathData="M48,14 L60,14 L59,18 L48,18 Z" />
+</vector>
