@@ -92,6 +92,9 @@ class MAINTAINANCEActivity : AppCompatActivity() {
     private var targetCameraLook = Vec3(0.00f, 0.20f, 0.00f)
     private var currentCameraLookAt = Vec3(0.00f, 0.20f, 0.00f)
 
+    private val liveCameraEyeState = mutableStateOf(Vec3(-2.20f, 1.20f, -2.40f))
+    private val liveCameraLookAtState = mutableStateOf(Vec3(0.00f, 0.20f, 0.00f))
+
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
@@ -129,10 +132,31 @@ class MAINTAINANCEActivity : AppCompatActivity() {
                     onPrevStepClick = { onPrevClicked() },
                     onBackClick = { finish() },
                     onHomeClick = { goHome() },
-                    onSettingsClick = { goSettings() }
+                    onSettingsClick = { goSettings() },
+                    showCameraDebugControls = false,
+                    cameraEye = liveCameraEyeState.value,
+                    cameraLookAt = liveCameraLookAtState.value,
+                    onCameraEyeChange = { newEye -> updateCameraPoseFromSliders(newEye, liveCameraLookAtState.value) },
+                    onCameraLookAtChange = { newLook -> updateCameraPoseFromSliders(liveCameraEyeState.value, newLook) },
+                    onResetCameraClick = { resetCameraToCurrentSlide() }
                 )
             }
         }
+    }
+
+    private fun updateCameraPoseFromSliders(eye: Vec3, lookAt: Vec3) {
+        is3DTransitionActive = false
+        currentCameraEye = eye
+        currentCameraLookAt = lookAt
+        liveCameraEyeState.value = eye
+        liveCameraLookAtState.value = lookAt
+        sceneView.cameraNode.position = Position(eye.x, eye.y, eye.z)
+        sceneView.cameraNode.lookAt(Position(lookAt.x, lookAt.y, lookAt.z))
+    }
+
+    private fun resetCameraToCurrentSlide() {
+        val slide = currentGuide?.slides?.getOrNull(currentSlideIndexState.intValue) ?: return
+        updateCameraPoseFromSliders(slide.eye, slide.lookAt)
     }
 
     private fun lockViewportGestures() {
@@ -167,6 +191,8 @@ class MAINTAINANCEActivity : AppCompatActivity() {
 
                 currentCameraEye = Vec3(eyeX, eyeY, eyeZ)
                 currentCameraLookAt = Vec3(lookX, lookY, lookZ)
+                liveCameraEyeState.value = currentCameraEye
+                liveCameraLookAtState.value = currentCameraLookAt
 
                 if (rawT >= 1.0f) {
                     is3DTransitionActive = false
