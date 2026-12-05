@@ -21,7 +21,7 @@ val P0301Guide = DtcGuide(
         "Toptul 5/8\" (16mm) Spark Plug Socket",
         "Toptul / Stanley Torque Wrench",
         "Toptul Universal Joint & Extension",
-        "Permatex Dielectric Grease"
+        "Permatex Dielectric Grease",
     ),
     estimatedTime = "30–40 mins",
     difficulty  = "Moderate",

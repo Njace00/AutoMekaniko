@@ -17,7 +17,7 @@ val ChangeOilGuide = MaintenanceGuide(
         "Oil Drain Pan",
         "Oil Funnel",
         "New Oil Filter",
-        "New Engine Oil"
+        "New Engine Oil",
     ),
     estimatedTime = "30–45 mins",
     difficulty = "Moderate",

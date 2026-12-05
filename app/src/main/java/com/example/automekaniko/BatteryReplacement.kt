@@ -14,7 +14,7 @@ val BatteryReplacementGuide = MaintenanceGuide(
         "Stanley / Toptul 10mm & 12mm Wrench/Sockets",
         "Wire Terminal Brush",
         "Heavy-Duty Safety Gloves",
-        "New 12V Car Battery"
+        "New 12V Car Battery",
     ),
     estimatedTime = "20–25 mins",
     difficulty = "Moderate",

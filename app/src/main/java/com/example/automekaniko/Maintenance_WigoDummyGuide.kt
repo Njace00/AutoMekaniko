@@ -15,7 +15,7 @@ val WigoVPMCGuide = MaintenanceGuide(
         "Toptul Tread Depth Gauge",
         "Microtex Microfiber Rag",
         "LED Inspection Flashlight",
-        "Toptul 10mm & 14mm Sockets (Ref)"
+        "Toptul 10mm & 14mm Sockets (Ref)",
     ),
     estimatedTime = "15–20 mins",
     difficulty = "Easy",

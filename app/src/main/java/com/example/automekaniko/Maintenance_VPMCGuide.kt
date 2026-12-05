@@ -17,7 +17,7 @@ val VPMCGuide = MaintenanceGuide(
         "Microtex Microfiber Rag",
         "LED Inspection Flashlight",
         "Prestone / Toyota Genuine Coolant",
-        "Toptul 10mm & 21mm Sockets (Ref)"
+        "Toptul 10mm & 21mm Sockets (Ref)",
     ),
     estimatedTime = "15–20 mins",
     difficulty = "Easy",

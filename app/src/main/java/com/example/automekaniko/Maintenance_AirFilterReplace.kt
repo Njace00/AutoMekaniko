@@ -13,7 +13,7 @@ val AirFilterReplacementGuide = MaintenanceGuide(
     requiredTools = listOf(
         "Stanley / Toptul 10mm Socket & Flathead",
         "New Engine Air Filter",
-        "Clean Shop Towel"
+        "Clean Shop Towel",
     ),
     estimatedTime = "10–15 mins",
     difficulty = "Easy",
