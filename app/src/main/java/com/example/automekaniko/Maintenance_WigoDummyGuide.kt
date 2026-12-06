@@ -10,6 +10,9 @@ val WigoVPMCGuide = MaintenanceGuide(
     glbFile = "wigo.glb",
     vehicleId = VehicleManager.WIGO.id,
     requiredTools = listOf(
+        "21mm L-Type Lug Wrench",
+        "Hydraulic Bottle Jack",
+        "Steel Jack Stands",
         "Brembo / Advics Brake Pads",
         "Toptul Tire Pressure Gauge",
         "Toptul Tread Depth Gauge",

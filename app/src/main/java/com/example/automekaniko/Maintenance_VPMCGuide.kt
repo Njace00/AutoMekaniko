@@ -11,6 +11,9 @@ val VPMCGuide = MaintenanceGuide(
     glbFile = "VPMC(Vehicle Preventive Maintainance Checklist).glb",
     vehicleId = VehicleManager.VIOS.id,
     requiredTools = listOf(
+        "21mm L-Type Lug Wrench",
+        "Hydraulic Bottle Jack",
+        "Steel Jack Stands",
         "Brembo / Advics Brake Pads",
         "Toptul Tire Pressure Gauge",
         "Toptul Tread Depth Gauge",
