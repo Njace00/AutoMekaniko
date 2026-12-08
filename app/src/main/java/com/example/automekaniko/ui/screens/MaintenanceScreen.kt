@@ -91,7 +91,7 @@ fun MaintenanceScreen(
     onBackClick: () -> Unit,
     onHomeClick: () -> Unit,
     onSettingsClick: () -> Unit,
-    showCameraDebugControls: Boolean = false,
+    showCameraDebugControls: Boolean = true,
     cameraEye: MAINTAINANCEActivity.Vec3 = MAINTAINANCEActivity.Vec3(-2.20f, 1.20f, -2.40f),
     cameraLookAt: MAINTAINANCEActivity.Vec3 = MAINTAINANCEActivity.Vec3(0.00f, 0.20f, 0.00f),
     onCameraEyeChange: ((MAINTAINANCEActivity.Vec3) -> Unit)? = null,
@@ -681,19 +681,6 @@ fun MaintenanceScreen(
                                         )
                                     }
 
-                                    if (showCameraDebugControls && onCameraEyeChange != null && onCameraLookAtChange != null) {
-                                        CameraSliderControls(
-                                            eye = cameraEye,
-                                            lookAt = cameraLookAt,
-                                            onEyeChange = onCameraEyeChange,
-                                            onLookAtChange = onCameraLookAtChange,
-                                            onResetClick = { onResetCameraClick?.invoke() },
-                                            modifier = Modifier
-                                                .align(Alignment.BottomStart)
-                                                .padding(start = 12.dp, bottom = 68.dp, end = 12.dp)
-                                        )
-                                    }
-
                                     // Bottom Step Action Row (Prev & Next Step Buttons)
                                     Row(
                                         modifier = Modifier
@@ -781,6 +768,19 @@ fun MaintenanceScreen(
                                             )
                                         }
                                     }
+                                }
+
+                                if (showCameraDebugControls && onCameraEyeChange != null && onCameraLookAtChange != null) {
+                                    CameraSliderControls(
+                                        eye = cameraEye,
+                                        lookAt = cameraLookAt,
+                                        onEyeChange = onCameraEyeChange,
+                                        onLookAtChange = onCameraLookAtChange,
+                                        onResetClick = { onResetCameraClick?.invoke() },
+                                        modifier = Modifier
+                                            .align(Alignment.BottomStart)
+                                            .padding(start = 12.dp, bottom = 68.dp, end = 12.dp)
+                                    )
                                 }
                             }
                         }

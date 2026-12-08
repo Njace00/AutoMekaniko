@@ -14,6 +14,7 @@ val maintenanceGuides: List<MaintenanceGuide> = listOf(
     BatteryReplacementGuide,
     WigoVPMCGuide,
     TireReplacementGuide,
+    BreakPadReplacement,
 )
 
 fun getMaintenanceGuidesForVehicle(vehicleId: String): List<MaintenanceGuide> {

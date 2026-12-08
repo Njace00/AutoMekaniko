@@ -36,8 +36,8 @@ val TireReplacementGuide = MaintenanceGuide(
             title = "Vehicle Overview",
             description = "Before getting started, take a moment to familiarize yourself with the tire and the tools needed for replacement. Make sure your vehicle is safely parked and your replacement tire is ready.",
 
-            eye = TireReplacementVec3(-0.55f, 0.11f, -0.34f),
-            lookAt = TireReplacementVec3(10.00f, -0.15f, 1.98f),
+            eye = TireReplacementVec3(-2.20f, 1.20f, -2.40f),
+            lookAt = TireReplacementVec3(0.00f, 0.20f, 0.00f),
 
             boltSize = "21mm Hex Wheel Lug Nuts (4×100 · 103 Nm)",
 
@@ -55,6 +55,39 @@ val TireReplacementGuide = MaintenanceGuide(
                 ChecklistStep(
                     label = "Secure the vehicle",
                     info = "Park on level ground, engage the parking brake, turn off the engine, and place wheel chocks behind the opposite wheels to prevent unwanted movement.",
+                    boltSize = "No bolts"
+                )
+            ),
+
+            animationStartTime = f(0),
+            animationTime = f(0),
+            animationDurationMs = 700L,
+        ),
+
+
+        TireReplacementSlide(
+            title = "Locate the Wheel",
+            description = "Now take a closer look at the wheel you will be working on. Identify the lug nuts, the wheel studs behind them, and where the jack and jack stand will go. Knowing the layout first makes the next steps faster and safer.",
+
+            eye = TireReplacementVec3(-0.55f, 0.11f, -0.34f),
+            lookAt = TireReplacementVec3(10.00f, -0.15f, 1.98f),
+
+            boltSize = "21mm Hex Wheel Lug Nuts (4×100)",
+
+            steps = listOf(
+                ChecklistStep(
+                    label = "Locate the lug nuts",
+                    info = "Find the four lug nuts holding the wheel to the hub. These are the nuts you will loosen first with the 21mm lug wrench.",
+                    boltSize = "21mm Lug Nuts (4×)"
+                ),
+                ChecklistStep(
+                    label = "Find the jacking point",
+                    info = "Locate the designated jacking and support points near the wheel. Check your owner's manual if you are unsure, since the wrong spot can damage the body or let the car slip.",
+                    boltSize = "No bolts"
+                ),
+                ChecklistStep(
+                    label = "Check the area around the wheel",
+                    info = "Make sure there is enough clear, level space around the wheel for the jack, jack stand and the removed tire.",
                     boltSize = "No bolts"
                 )
             ),

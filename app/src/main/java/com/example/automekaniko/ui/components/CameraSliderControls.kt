@@ -57,7 +57,7 @@ fun CameraSliderControls(
     onResetClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    var isExpanded by remember { mutableStateOf(false) }
+    var isExpanded by remember { mutableStateOf(true) }
     val context = LocalContext.current
 
     val eyeXStr = String.format(Locale.US, "%.2f", eye.x)
