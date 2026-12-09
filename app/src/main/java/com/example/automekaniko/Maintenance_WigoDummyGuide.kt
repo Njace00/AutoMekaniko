@@ -48,7 +48,7 @@ val WigoVPMCGuide = MaintenanceGuide(
                 )
             ),
             animationStartTime = f(0),
-            animationTime = f(0),
+            animationTime = f(1),
             animationDurationMs = 650L,
             infoTitle = "Wigo 1.0L Maintenance Specs",
             infoItems = listOf(
@@ -82,7 +82,7 @@ val WigoVPMCGuide = MaintenanceGuide(
                 )
             ),
             animationStartTime = f(0),
-            animationTime = f(0),
+            animationTime = f(60),
             animationDurationMs = 650L,
             infoTitle = "Wigo 1.0L Maintenance Specs",
             infoItems = listOf(
@@ -115,8 +115,8 @@ val WigoVPMCGuide = MaintenanceGuide(
                     boltSize = "No bolts (Close hood firmly until latched)"
                 )
             ),
-            animationStartTime = f(0),
-            animationTime = f(0),
+            animationStartTime = f(60),
+            animationTime = f(60),
             animationDurationMs = 650L,
             infoTitle = "Wigo 1.0L Maintenance Specs",
             infoItems = listOf(
