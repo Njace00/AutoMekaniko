@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Outer Black C-Frame Steel Body -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M12,8 L44,8 L44,16 L22,16 L22,48 L44,48 L44,56 L12,56 Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M28,8 L44,8 L44,16 L28,16 Z M28,48 L44,48 L44,56 L28,56 Z" />
+
+    <!-- Upper Fixed Anvil Pad -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M38,16 L44,16 L44,20 L38,20 Z" />
+
+    <!-- Threaded Spindle Shaft -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M39,26 L43,26 L43,48 L39,48 Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M39,28 L43,28 M39,32 L43,32 M39,36 L43,36 M39,40 L43,40 M39,44 L43,44"
+        android:strokeWidth="1.5"
+        android:strokeColor="#37474F" />
+
+    <!-- Lower Swivel Pad Cap -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M37,22 L45,22 L45,26 L37,26 Z" />
+
+    <!-- Bottom T-Handle Sliding Pin Bar -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M24,54 L58,54 L58,58 L24,58 Z" />
+    <!-- T-Handle End Knobs -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M22,53 A3,3 0 1,1 22,52.9 M58,53 A3,3 0 1,1 58,52.9" />
+</vector>

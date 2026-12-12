@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Base Plate Body -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M16,56 L48,56 L48,62 L16,62 Z" />
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M16,56 L32,56 L32,62 L16,62 Z" />
+
+    <!-- Main Red Hydraulic Fluid Cylinder Body -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M22,26 L42,26 L40,56 L24,56 Z" />
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M32,26 L42,26 L40,56 L32,56 Z" />
+
+    <!-- White Würth Label Section -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M23,32 L41,32 L40,44 L24,44 Z" />
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M25,34 L39,34 L39,36 L25,36 Z" />
+
+    <!-- Inner Chrome Extension Ram Piston -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M27,12 L37,12 L37,26 L27,26 Z" />
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M32,12 L37,12 L37,26 L32,26 Z" />
+
+    <!-- Top Grooved Jack Saddle Pad -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M25,6 L39,6 L38,12 L26,12 Z" />
+
+    <!-- Side Pump Lever Socket Base & Handle Tube -->
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M40,36 L52,32 L56,48 L40,50 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M10,48 L42,48 L42,52 L10,52 Z" />
+</vector>

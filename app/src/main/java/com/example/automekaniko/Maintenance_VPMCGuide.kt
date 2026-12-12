@@ -11,13 +11,14 @@ val VPMCGuide = MaintenanceGuide(
     glbFile = "VPMC(Vehicle Preventive Maintainance Checklist).glb",
     vehicleId = VehicleManager.VIOS.id,
     requiredTools = listOf(
+        "6-Inch C-Clamp Tool",
         "Brembo / Advics Brake Pads",
         "Toptul Tire Pressure Gauge",
         "Toptul Tread Depth Gauge",
         "Microtex Microfiber Rag",
         "LED Inspection Flashlight",
         "Prestone / Toyota Genuine Coolant",
-        "Toptul 10mm & 21mm Sockets (Ref)"
+        "Toptul 10mm & 21mm Sockets (Ref)",
     ),
     estimatedTime = "15–20 mins",
     difficulty = "Easy",

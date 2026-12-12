@@ -10,12 +10,13 @@ val WigoVPMCGuide = MaintenanceGuide(
     glbFile = "wigo.glb",
     vehicleId = VehicleManager.WIGO.id,
     requiredTools = listOf(
+        "6-Inch C-Clamp Tool",
         "Brembo / Advics Brake Pads",
         "Toptul Tire Pressure Gauge",
         "Toptul Tread Depth Gauge",
         "Microtex Microfiber Rag",
         "LED Inspection Flashlight",
-        "Toptul 10mm & 14mm Sockets (Ref)"
+        "Toptul 10mm & 14mm Sockets (Ref)",
     ),
     estimatedTime = "15–20 mins",
     difficulty = "Easy",

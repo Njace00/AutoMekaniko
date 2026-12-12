@@ -62,6 +62,10 @@ data class ToolDetailInfo(
 private fun getToolImageRes(toolName: String): Int? {
     val lower = toolName.lowercase()
     return when {
+        lower.contains("c-clamp") || lower.contains("c clamp") || lower.contains("clamp") -> R.drawable.ic_tool_c_clamp
+        lower.contains("lug wrench") || lower.contains("wheel wrench") -> R.drawable.ic_tool_lug_wrench
+        lower.contains("jack stand") || lower.contains("jack stands") -> R.drawable.ic_tool_jack_stands
+        lower.contains("hydraulic jack") || lower.contains("bottle jack") || lower.contains("car jack") || lower.contains("jack") -> R.drawable.ic_tool_bottle_jack
         lower.contains("wire brush") || lower.contains("terminal brush") -> R.drawable.ic_tool_wire_brush
         lower.contains("gloves") || lower.contains("safety gloves") || lower.contains("goggles") -> R.drawable.ic_tool_safety_gloves
         lower.contains("battery") -> R.drawable.ic_part_car_battery
@@ -97,6 +101,46 @@ private fun getToolImageRes(toolName: String): Int? {
 private fun getToolDetailInfo(toolName: String): ToolDetailInfo {
     val lower = toolName.lowercase()
     return when {
+        lower.contains("c-clamp") || lower.contains("c clamp") || lower.contains("clamp") -> ToolDetailInfo(
+            name = "6-Inch C-Clamp Tool",
+            usage = "Heavy-duty 6-inch C-Clamp tool used to press and retract the brake caliper hydraulic piston back into its cylinder bore before installing thick new ceramic brake pads.",
+            tip = "Place the old brake pad against the caliper piston face before applying the C-Clamp screw to distribute pressure evenly without marring the piston surface.",
+            recommendedBrand = "Toptul / Stanley / King Tony / Flyman USA (Ace Hardware, Handyman, Blade PH)",
+            replacementMileage = "C-Clamp Tool Brands & Estimated Prices (Best to Budget):\n" +
+                    "🥇 BEST / PREMIUM: Toptul / King Tony 6-Inch Malleable Iron C-Clamp (₱1,200–₱1,800)\n" +
+                    "🥈 MID-RANGE: Stanley 6-Inch Heavy-Duty C-Clamp (₱550–₱850)\n" +
+                    "🥉 ON A BUDGET: Flyman USA / Eagle 6-Inch C-Clamp (₱280–₱450)"
+        )
+        lower.contains("lug wrench") || lower.contains("wheel wrench") -> ToolDetailInfo(
+            name = "21mm L-Type Lug Wrench",
+            usage = "L-shaped heavy steel socket wrench used to loosen and torque 21mm wheel lug nuts on Toyota Vios and Toyota Wigo. Always break lug nuts loose 1/2 turn counter-clockwise while vehicle is still resting on the ground before jacking up.",
+            tip = "Tighten lug nuts in a criss-cross star pattern to 103 Nm (76 ft-lb) torque to ensure even wheel hub clamping pressure.",
+            recommendedBrand = "Toptul / Stanley / King Tony / Flyman USA (Ace Hardware, Handyman, Blade PH)",
+            replacementMileage = "Lug Wrench Brands & Estimated Prices (Best to Budget):\n" +
+                    "🥇 BEST / PREMIUM: Toptul / King Tony Telescoping 1/2\" Wheel Wrench (₱850–₱1,400)\n" +
+                    "🥈 MID-RANGE: Stanley 21mm L-Type Heavy-Duty Wrench (₱450–₱750)\n" +
+                    "🥉 ON A BUDGET: Flyman USA / OEM Emergency Wheel Wrench (₱250–₱400)"
+        )
+        lower.contains("jack stand") || lower.contains("jack stands") -> ToolDetailInfo(
+            name = "Heavy-Duty Steel Jack Stands",
+            usage = "Mechanical ratchet-type steel safety stands placed under vehicle frame pinch welds after jacking up to hold the vehicle weight 100% securely while changing tires.",
+            tip = "Always use jack stands in matching pairs on a flat, solid concrete surface with safety locking pins engaged.",
+            recommendedBrand = "Toptul / Big Red Torin / Stanley / Omni (Ace Hardware, Handyman, Blade PH)",
+            replacementMileage = "Jack Stand Brands & Estimated Prices (Best to Budget):\n" +
+                    "🥇 BEST / PREMIUM: Toptul / Big Red Torin 3-Ton Ratchet Jack Stands (₱2,400–₱3,500 / pair)\n" +
+                    "🥈 MID-RANGE: Stanley / Omni 3-Ton Heavy Duty Jack Stands (₱1,500–₱2,200 / pair)\n" +
+                    "🥉 ON A BUDGET: Flyman USA 3-Ton Jack Stands (₱950–₱1,400 / pair)"
+        )
+        lower.contains("hydraulic jack") || lower.contains("bottle jack") || lower.contains("car jack") || lower.contains("jack") -> ToolDetailInfo(
+            name = "Hydraulic Bottle Jack",
+            usage = "Heavy-duty 2-Ton hydraulic jack placed underneath reinforced frame pinch welds or jacking points to raise the vehicle safely off the ground.",
+            tip = "NEVER place any body part under a vehicle supported ONLY by a hydraulic jack! Always lower the car onto heavy-duty steel jack stands before working.",
+            recommendedBrand = "Würth / Toptul / Stanley / Omni / Flyman USA (Ace Hardware, Handyman, Blade PH)",
+            replacementMileage = "Hydraulic Jack Brands & Estimated Prices (Best to Budget):\n" +
+                    "🥇 BEST / PREMIUM: Würth 2-Ton Hydraulic Bottle Jack / Toptul (₱2,800–₱4,500)\n" +
+                    "🥈 MID-RANGE: Stanley / Omni 2-Ton Hydraulic Jack (₱1,600–₱2,400)\n" +
+                    "🥉 ON A BUDGET: Flyman USA / Daiso 2T Jack (₱900–₱1,400)"
+        )
         lower.contains("battery") -> ToolDetailInfo(
             name = "12V Automotive Car Battery",
             usage = "Provides high cold cranking amps (CCA) to turn over the starter motor, power ECM engine computers, headlights, and electrical accessories. Ensure battery size and terminal orientation match original.",
@@ -318,13 +362,16 @@ fun ToolsPrepDialog(
     val checkedMap = remember { mutableStateMapOf<Int, Boolean>() }
     val allChecked = safetyChecklist.isEmpty() || safetyChecklist.indices.all { checkedMap[it] == true }
     var selectedToolForInfo by remember { mutableStateOf<String?>(null) }
+    val maxDialogHeight = (LocalConfiguration.current.screenHeightDp * 0.88f).dp
 
     Dialog(
         onDismissRequest = onDismiss,
         properties = DialogProperties(usePlatformDefaultWidth = false)
     ) {
         Surface(
-            modifier = modifier.fillMaxWidth(0.92f),
+            modifier = modifier
+                .fillMaxWidth(0.94f)
+                .heightIn(max = maxDialogHeight),
             shape = RoundedCornerShape(24.dp),
             color = MaterialTheme.colorScheme.surface,
             border = BorderStroke(1.5.dp, ThemeRed),
