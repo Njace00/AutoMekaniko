@@ -12,6 +12,7 @@ val BreakPadReplacement = MaintenanceGuide(
     vehicleId = VehicleManager.VIOS.id,
 
     requiredTools = listOf(
+        "Brembo / Advics Brake Pads",
         "21mm Lug Wrench",
         "Hydraulic Jack",
         "Jack Stands",
@@ -19,7 +20,7 @@ val BreakPadReplacement = MaintenanceGuide(
         "C-Clamp or Piston Compression Tool",
         "Brake Cleaner Spray",
         "High-Temp Brake Grease",
-        "Torque Wrench"
+        "Torque Wrench",
     ),
 
     estimatedTime = "45–60 mins",
