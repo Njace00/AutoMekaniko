@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Left Jack Stand Base & Legs -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M12,28 L20,28 L28,58 L4,58 Z" />
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M16,28 L20,28 L28,58 L16,58 Z" />
+    <!-- Triangular Center Cutout -->
+    <path
+        android:fillColor="#121316"
+        android:pathData="M16,36 L12,52 L20,52 Z" />
+    <!-- Black Support Saddle Crown -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M8,10 L24,10 L22,18 L10,18 Z M14,18 L18,18 L18,28 L14,28 Z" />
+
+    <!-- Right Jack Stand Base & Legs -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M44,28 L52,28 L60,58 L36,58 Z" />
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M48,28 L52,28 L60,58 L48,58 Z" />
+    <!-- Triangular Center Cutout -->
+    <path
+        android:fillColor="#121316"
+        android:pathData="M48,36 L44,52 L52,52 Z" />
+    <!-- Black Support Saddle Crown -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M40,10 L56,10 L54,18 L42,18 Z M46,18 L50,18 L50,28 L46,28 Z" />
+</vector>

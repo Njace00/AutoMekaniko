@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Top-Left Washer Stack -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M8,20 A16,10 0 1,0 40,20 A16,10 0 1,0 8,20 Z" />
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M12,20 A12,7.5 0 1,0 36,20 A12,7.5 0 1,0 12,20 Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M18,20 A6,3.5 0 1,0 30,20 A6,3.5 0 1,0 18,20 Z" />
+
+    <!-- Top-Right Washer Stack -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M24,22 A16,10 0 1,0 56,22 A16,10 0 1,0 24,22 Z" />
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M28,22 A12,7.5 0 1,0 52,22 A12,7.5 0 1,0 28,22 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M34,22 A6,3.5 0 1,0 46,22 A6,3.5 0 1,0 34,22 Z" />
+
+    <!-- Bottom Foreground Single Crush Washer -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M10,44 A18,12 0 1,0 46,44 A18,12 0 1,0 10,44 Z" />
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M14,44 A14,9 0 1,0 42,44 A14,9 0 1,0 14,44 Z" />
+    <path
+        android:fillColor="#263238"
+        android:pathData="M20,44 A8,5 0 1,0 36,44 A8,5 0 1,0 20,44 Z" />
+</vector>

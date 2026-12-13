@@ -62,6 +62,11 @@ data class ToolDetailInfo(
 private fun getToolImageRes(toolName: String): Int? {
     val lower = toolName.lowercase()
     return when {
+        lower.contains("crush washer") || lower.contains("drain plug washer") || lower.contains("washer") || lower.contains("crush gasket") -> R.drawable.ic_part_crush_washer
+        lower.contains("c-clamp") || lower.contains("c clamp") || lower.contains("clamp") -> R.drawable.ic_tool_c_clamp
+        lower.contains("lug wrench") || lower.contains("wheel wrench") -> R.drawable.ic_tool_lug_wrench
+        lower.contains("jack stand") || lower.contains("jack stands") -> R.drawable.ic_tool_jack_stands
+        lower.contains("hydraulic jack") || lower.contains("bottle jack") || lower.contains("car jack") || lower.contains("jack") -> R.drawable.ic_tool_bottle_jack
         lower.contains("wire brush") || lower.contains("terminal brush") -> R.drawable.ic_tool_wire_brush
         lower.contains("gloves") || lower.contains("safety gloves") || lower.contains("goggles") -> R.drawable.ic_tool_safety_gloves
         lower.contains("battery") -> R.drawable.ic_part_car_battery
@@ -80,7 +85,7 @@ private fun getToolImageRes(toolName: String): Int? {
         lower.contains("flashlight") || lower.contains("penlight") -> R.drawable.ic_tool_flashlight
         lower.contains("cleaner") -> R.drawable.ic_tool_throttle_cleaner
         lower.contains("toothbrush") || lower.contains("cleaning brush") -> R.drawable.ic_tool_toothbrush
-        lower.contains("gasket") -> R.drawable.ic_part_throttle_gasket
+        lower.contains("gasket") && !lower.contains("crush") -> R.drawable.ic_part_throttle_gasket
         lower.contains("multimeter") -> R.drawable.ic_tool_multimeter
         lower.contains("screwdriver") -> R.drawable.ic_tool_screwdriver
         lower.contains("gap") || lower.contains("feeler") || lower.contains("gapper") -> R.drawable.ic_tool_gap_gauge
@@ -97,6 +102,17 @@ private fun getToolImageRes(toolName: String): Int? {
 private fun getToolDetailInfo(toolName: String): ToolDetailInfo {
     val lower = toolName.lowercase()
     return when {
+        lower.contains("crush washer") || lower.contains("drain plug washer") || lower.contains("washer") || lower.contains("crush gasket") -> ToolDetailInfo(
+            name = "New Oil Drain Plug Crush Washer",
+            usage = "Soft deformable aluminum or copper crush gasket placed between the engine oil pan drain bolt and oil pan mating surface to form a 100% fluid-tight seal under torque.",
+            tip = "Crush washers deform when torqued to 35–40 Nm (26–30 lb-ft) to seal fluid micro-gaps. ALWAYS replace with a fresh washer during every oil change to prevent slow oil pan drips!",
+            recommendedBrand = "Toyota Genuine / Dorman / Vic Oil Drain Plug Gasket (Toyota Auto Parts, Ace Hardware, Blade PH)",
+            replacementMileage = "Crush Washer Brands & Estimated Prices (Best to Budget):\n" +
+                    "🥇 BEST / PREMIUM: Toyota Genuine Aluminum Crush Washer (12157-10010 / 90430-12031) (₱80–₱150 / pc)\n" +
+                    "🥈 MID-RANGE: Dorman / Vic Oil Drain Plug Washer Multi-Pack (₱40–₱80 / pc)\n" +
+                    "🥉 ON A BUDGET: Generic Aluminum / Copper 12mm Drain Plug Washers (₱15–₱35 / pc)\n" +
+                    "🚗 Drain Bolt Specs: Toyota Vios & Wigo (14mm Hex Head Bolt / M12 Thread × 1.25 Pitch)"
+        )
         lower.contains("battery") -> ToolDetailInfo(
             name = "12V Automotive Car Battery",
             usage = "Provides high cold cranking amps (CCA) to turn over the starter motor, power ECM engine computers, headlights, and electrical accessories. Ensure battery size and terminal orientation match original.",
