@@ -133,7 +133,7 @@ class MAINTAINANCEActivity : AppCompatActivity() {
                     onBackClick = { finish() },
                     onHomeClick = { goHome() },
                     onSettingsClick = { goSettings() },
-                    showCameraDebugControls = true,
+                    showCameraDebugControls = false,
                     cameraEye = liveCameraEyeState.value,
                     cameraLookAt = liveCameraLookAtState.value,
                     onCameraEyeChange = { newEye -> updateCameraPoseFromSliders(newEye, liveCameraLookAtState.value) },

@@ -12,9 +12,10 @@ val maintenanceGuides: List<MaintenanceGuide> = listOf(
     ChangeOilGuide,
     AirFilterReplacementGuide,
     BatteryReplacementGuide,
-    WigoVPMCGuide,
     TireReplacementGuide,
     BreakPadReplacement,
+    WigoChangeBattery,
+    WigoChangeAirFilter,
 )
 
 fun getMaintenanceGuidesForVehicle(vehicleId: String): List<MaintenanceGuide> {

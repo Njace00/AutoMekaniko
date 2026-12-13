@@ -91,7 +91,7 @@ fun MaintenanceScreen(
     onBackClick: () -> Unit,
     onHomeClick: () -> Unit,
     onSettingsClick: () -> Unit,
-    showCameraDebugControls: Boolean = true,
+    showCameraDebugControls: Boolean = false,
     cameraEye: MAINTAINANCEActivity.Vec3 = MAINTAINANCEActivity.Vec3(-2.20f, 1.20f, -2.40f),
     cameraLookAt: MAINTAINANCEActivity.Vec3 = MAINTAINANCEActivity.Vec3(0.00f, 0.20f, 0.00f),
     onCameraEyeChange: ((MAINTAINANCEActivity.Vec3) -> Unit)? = null,
